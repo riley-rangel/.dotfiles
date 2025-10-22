@@ -1,1 +1,31 @@
 .cursor
+
+# Node.js
+node_modules/
+dist/
+build/
+*.log
+.env*
+.DS_Store
+
+# Testing
+coverage/
+*.lcov
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+*.tmp
+
+# Dependencies
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript
+*.tsbuildinfo

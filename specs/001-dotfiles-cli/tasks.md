@@ -38,7 +38,7 @@
 
 ### Task 0.1: Create Directory Structure
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P0 (Prerequisite)  
 **Est. Time**: 5 minutes  
 **Dependencies**: None
@@ -64,7 +64,7 @@ mkdir -p scripts dotfiles
 
 ### Task 0.2: Create Configuration Files
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P0 (Prerequisite)  
 **Est. Time**: 15 minutes  
 **Dependencies**: Task 0.1
@@ -94,7 +94,7 @@ Set up TypeScript, Biome.js, and Vitest configurations.
 
 ### Task 0.3: Create Wrapper Scripts
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P0 (Prerequisite)  
 **Est. Time**: 10 minutes  
 **Dependencies**: Task 0.2
@@ -137,7 +137,7 @@ chmod +x dotfiles
 
 ### Task 1.1: Implement Type Models
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P1 (Foundation)  
 **Est. Time**: 15 minutes  
 **Dependencies**: Task 0.2
@@ -170,7 +170,7 @@ Define all TypeScript interfaces for configuration entities.
 
 ### Task 1.2: Implement Pipe Utility
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P1 (Foundation)  
 **Est. Time**: 10 minutes  
 **Dependencies**: None
@@ -202,7 +202,7 @@ Implement functional composition utility for command registration.
 
 ### Task 1.3: Implement Logger Utility
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P1 (Foundation)  
 **Est. Time**: 20 minutes  
 **Dependencies**: Task 0.2 (chalk dependency)
@@ -237,7 +237,7 @@ Implement structured logger supporting human-readable and JSON output.
 
 ### Task 1.4: Implement Platform Detection
 
-**Status**: ⏳ Pending  
+**Status**: ✅ Complete  
 **Priority**: P1 (Foundation)  
 **Est. Time**: 15 minutes  
 **Dependencies**: Task 1.1 (models/config.ts)
