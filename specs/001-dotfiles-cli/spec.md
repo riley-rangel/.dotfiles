@@ -111,6 +111,7 @@ A developer creates useful automation scripts for their workflow and wants to ma
 - What happens when dotfiles contain sensitive data like API keys? The system should warn users about committing sensitive data and support integration with secret management tools.
 - How are conflicting changes from multiple machines handled? Since dotfiles use symlinks, conflicts are handled at the git repository level. When pulling updates, git will detect merge conflicts which the developer must resolve before the symlinked files are updated.
 - What happens if a symlink is broken or deleted? The sync command should detect broken symlinks and offer to recreate them.
+- What happens if git authentication is not configured? Bootstrap and sync operations that require git access will fail with clear error messages directing users to configure SSH keys or HTTPS credentials. The bootstrap script should prefer HTTPS URLs with credential caching for simpler setup, with SSH as an advanced option.
 
 ## Requirements
 
