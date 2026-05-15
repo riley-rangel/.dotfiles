@@ -18,7 +18,7 @@ func Clone(url, dest string) error {
 }
 
 func Pull(repoPath string) error {
-	return run(repoPath, "git", "pull")
+	return run(repoPath, "git", "pull", "--rebase")
 }
 
 func Push(repoPath string) error {

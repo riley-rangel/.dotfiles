@@ -93,6 +93,9 @@ func runStatus(penduloDir string) {
 }
 
 func defaultPenduloDir() (string, error) {
+	if dir := os.Getenv("PENDULO_HOME"); dir != "" {
+		return dir, nil
+	}
 	home, err := os.UserHomeDir()
 	if err != nil {
 		return "", err
